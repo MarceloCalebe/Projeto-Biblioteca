@@ -1,0 +1,134 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body{
+    background: #61b485;
+
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+
+    padding: 20px;
+}
+
+/* Card */
+.card{
+    width: 500px;
+
+    background: #2f956d;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Título */
+.card h1{
+    color: white;
+
+    margin-bottom: 10px;
+
+    font-size: 40px;
+}
+
+/* Texto */
+.card p{
+    color: #f1f1f1;
+
+    margin-bottom: 30px;
+}
+
+/* Caixa */
+.caixa{
+    background: #247a59;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+/* Ícone */
+.caixa i{
+    color: white;
+
+    margin-right: 10px;
+
+    font-size: 20px;
+}
+
+/* Input */
+.caixa input{
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+/* Placeholder */
+.caixa input::placeholder{
+    color: #e4e4e4;
+}
+
+/* Botão */
+button{
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: white;
+
+    color: #2f956d;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Hover */
+button:hover{
+    transform: scale(1.02);
+}
+
+/* Responsivo */
+@media (max-width: 600px){
+
+    .card{
+        width: 90%;
+    }
+
+    .card h1{
+        font-size: 30px;
+    }
+
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="menulivros.css">
+</head>
+<body>
+
+    <div class="container">
+
+        
+        <aside class="sidebar">
+
+            <div class="logo-container">
+                <img src="logolivro.jpg" alt="Logo" class="logo">
+            </div>
+
+            <nav class="menu">
+                <a href="#" class="menu-item active">Início</a>
+                <a href="#" class="menu-item">Usuários</a>
+                <a href="#" class="menu-item">Aluguéis</a>
+                <a href="#" class="menu-item">Editoras</a>
+            </nav>
+
+        </aside>
+
+        
+        <main class="main-content">
+
+            <!-- parte de cima -->
+            <header class="header">
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+                    <input type="text" placeholder="Pesquisar livros...">
+                </div>
+
+                <button class="btn-add">
+                    Adicionar +
+                </button>
+
+            </header>
+
+            <!-- listinha dos livros -->
+            <section class="lista-livros">
+
+                <h1>A</h1>
+
+                <div class="livro-item">
+                    <span>Almolhoh Hoshoio</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>A que pena seria</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Assim que inicia</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Atari: incrível mundo novo</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <h1>B</h1>
+
+                <div class="livro-item">
+                    <span>Batalha Naval</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Beleza cruel</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Bíblia Sagrada</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Branca de neve</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!--aba de edição-->
+
+<div id="popup" class="popup">
+
+    <div class="popup-content">
+
+        <a href="#" class="close-btn">✕</a>
+
+        <h2>Editar livro:</h2>
+
+        <form class="edit-form">
+
+            <!-- NOME -->
+            <div class="campo">
+                <label for="nomeLivro">Nome do livro</label>
+                <input
+                    type="text"
+                    id="nomeLivro"
+                    name="nomeLivro"
+                    placeholder="Digite o nome do livro"
+                >
+            </div>
+
+            <!-- EDITORA -->
+            <div class="campo">
+                <label for="editoraLivro">Editora</label>
+                <input
+                    type="text"
+                    id="editoraLivro"
+                    name="editoraLivro"
+                    placeholder="Digite a editora"
+                >
+            </div>
+
+            <!-- AUTOR -->
+            <div class="campo">
+                <label for="autorLivro">Autor</label>
+                <input
+                    type="text"
+                    id="autorLivro"
+                    name="autorLivro"
+                    placeholder="Digite o autor"
+                >
+            </div>
+
+            <!-- CATEGORIA -->
+            <div class="campo">
+                <label for="categoriaLivro">
+                    Categoria
+                </label>
+
+                <select
+                    id="categoriaLivro"
+                    name="categoriaLivro"
+                >
+                    <option value="">
+                        Selecione uma categoria
+                    </option>
+
+                    <option value="romance">
+                        Romance
+                    </option>
+
+                    <option value="fantasia">
+                        Fantasia
+                    </option>
+
+                    <option value="terror">
+                        Terror
+                    </option>
+
+                    <option value="ficcao">
+                        Ficção científica
+                    </option>
+
+                    <option value="drama">
+                        Drama
+                    </option>
+
+                </select>
+            </div>
+
+            <!-- BOTÕES -->
+            <div class="bottom-buttons">
+
+                <button
+                    type="button"
+                    class="delete"
+                    id="btnExcluir"
+                >
+                    Excluir livro
+                </button>
+
+                <button
+                    type="submit"
+                    class="save"
+                    id="btnSalvar"
+                >
+                    Salvar
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+</body>
+</html>

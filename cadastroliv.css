@@ -1,0 +1,189 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body {
+    background: #2d8b68;
+
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+
+    padding: 20px;
+}
+
+
+.card {
+    background: #5cad7c;
+
+    width: 1000px;
+
+    border-radius: 10px;
+
+    padding: 30px;
+
+    display: flex;
+
+    gap: 30px;
+}
+
+/*esticar caixa de texto aqui*/
+.esquerda {
+    width: 100%;
+}
+
+
+.esquerda h1 {
+    color: white;
+
+    margin-bottom: 15px;
+}
+
+
+.esquerda p {
+    color: #f1f1f1;
+
+    margin-bottom: 20px;
+}
+
+
+.esquerda img {
+    width: 200px;
+}
+
+/*estiquei a caixa de texto aqui*/
+.direita {
+    width: 100%;
+}
+
+
+.linha {
+    display: flex;
+
+    gap: 15px;
+
+    margin-bottom: 15px;
+}
+
+
+.caixa {
+    background: #2d8b68;
+
+    padding: 12px;
+
+    border-radius: 6px;
+
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+}
+
+/* buguelinhos */
+.caixa i {
+    color: white;
+
+    margin-right: 20px;
+}
+
+
+.caixa input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+/* Placeholder */
+.caixa input::placeholder {
+    color: #e4e4e4;
+}
+
+/* Caixa grande */
+.grande {
+    margin-bottom: 25px;
+}
+
+/* Select */
+select {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    margin-bottom: 20px;
+
+    background: #2d8b68;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+/* Botão */
+button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: white;
+
+    color: #5cad7c;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Hover */
+button:hover {
+    transform: scale(1.02);
+}
+
+/* Responsivo */
+@media (max-width: 800px) {
+
+    .card {
+        flex-direction: column;
+    }
+
+    .esquerda,
+    .direita {
+        width: 100%;
+    }
+
+    .linha {
+        flex-direction: column;
+    }
+
+    .esquerda {
+        text-align: center;
+    }
+
+}

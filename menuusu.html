@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="menuusu.css">
+</head>
+<body>
+
+    <div class="container">
+
+        
+        <aside class="sidebar">
+
+            <div class="logo-container">
+                <img src="logolivro.jpg" alt="Logo" class="logo">
+            </div>
+
+            <nav class="menu">
+                <a href="#" class="menu-item">Início</a>
+                <a href="#" class="menu-item active">Usuários</a>
+                <a href="#" class="menu-item">Aluguéis</a>
+                <a href="#" class="menu-item">Editoras</a>
+            </nav>
+
+        </aside>
+
+        
+        <main class="main-content">
+
+            <!-- parte de cima -->
+            <header class="header">
+
+                <div class="search-box">
+    <span class="search-icon">⌕</span>
+    <input type="text" placeholder="Pesquisar usuários...">
+</div>
+
+                <button class="btn-add">
+                    Adicionar +
+                </button>
+
+            </header>
+
+            
+
+        <section class="lista-livros">
+
+    <h1>A</h1>
+
+    <div class="livro-item">
+        <span>AnaAlcantara2024</span>
+        <a href="#popup" class="dots">⋮</a>
+    </div>
+
+    <div class="livro-item">
+        <span>AnaChaves2025</span>
+        <a href="#popup" class="dots">⋮</a>
+    </div>
+
+    <div class="livro-item">
+        <span>AlissonMendonça2024</span>
+        <a href="#popup" class="dots">⋮</a>
+    </div>
+
+    <div class="livro-item">
+        <span>ArgônioSátiro2026</span>
+        <a href="#popup" class="dots">⋮</a>
+    </div>
+
+    <h1>B</h1>
+
+    <div class="livro-item">
+        <span>BeatrizCarvalho2025</span>
+        <a href="#popup" class="dots">⋮</a>
+    </div>
+
+    <div class="livro-item">
+        <span>BelineMenezes2024</span>
+        <a href="#popup" class="dots">⋮</a>
+    </div>
+
+    <div class="livro-item">
+        <span>BenícioRocha2026</span>
+        <a href="#popup" class="dots">⋮</a>
+    </div>
+
+    <div class="livro-item">
+        <span>BrunoDantas2021</span>
+        <a href="#popup" class="dots">⋮</a>
+    </div>
+
+</section>
+
+    </div>
+
+    <!--aba de edição-->
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+
+    <div class="popup-content">
+
+        <a href="#" class="close-btn">✕</a>
+
+        <h2>Editar usuário:</h2>
+
+        <h3 id="nomeUsuario">
+            SemijoiasSantos2026
+        </h3>
+
+        <form class="edit-form">
+
+            <!-- SÉRIE -->
+            <div class="campo">
+                <label for="serieUsuario">
+                    Série
+                </label>
+
+                <input
+                    type="text"
+                    id="serieUsuario"
+                    name="serieUsuario"
+                    placeholder="Digite a série..."
+                >
+            </div>
+
+            <!-- ENDEREÇO -->
+            <div class="campo">
+                <label for="enderecoUsuario">
+                    Endereço
+                </label>
+
+                <input
+                    type="text"
+                    id="enderecoUsuario"
+                    name="enderecoUsuario"
+                    placeholder="Digite o endereço..."
+                >
+            </div>
+
+            <!-- CONTATO -->
+            <div class="campo">
+                <label for="contatoUsuario">
+                    Contato
+                </label>
+
+                <input
+                    type="text"
+                    id="contatoUsuario"
+                    name="contatoUsuario"
+                    placeholder="Digite o contato..."
+                >
+            </div>
+
+            <!-- FUNÇÃO -->
+            <div class="campo">
+                <label for="funcaoUsuario">
+                    Função
+                </label>
+
+                <select
+                    id="funcaoUsuario"
+                    name="funcaoUsuario"
+                >
+                    <option value="">
+                        Selecione
+                    </option>
+
+                    <option value="aluno">
+                        Aluno
+                    </option>
+
+                    <option value="professor">
+                        Professor
+                    </option>
+
+                    <option value="bibliotecario">
+                        Bibliotecário
+                    </option>
+
+                    <option value="coordenador">
+                        Coordenador
+                    </option>
+                </select>
+            </div>
+
+            <!-- BOTÕES -->
+            <div class="bottom-buttons">
+
+                <button
+                    type="button"
+                    class="delete"
+                    id="btnExcluirUsuario"
+                >
+                    Excluir usuário
+                </button>
+
+                <button
+                    type="submit"
+                    class="save"
+                    id="btnSalvarUsuario"
+                >
+                    Salvar
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+</div>
+</body>
+</html>

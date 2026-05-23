@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="menuedt.css">
+</head>
+<body>
+
+    <div class="container">
+
+        
+        <aside class="sidebar">
+
+            <div class="logo-container">
+                <img src="logolivro.jpg" alt="Logo" class="logo">
+            </div>
+
+            <nav class="menu">
+                <a href="#" class="menu-item">Início</a>
+                <a href="#" class="menu-item">Usuários</a>
+                <a href="#" class="menu-item">Aluguéis</a>
+                <a href="#" class="menu-item active">Editoras</a>
+            </nav>
+
+        </aside>
+
+        
+        <main class="main-content">
+
+            <!-- parte de cima -->
+            <header class="header">
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+                    <input type="text" placeholder="Pesquisar editora...">
+                </div>
+
+                <button class="btn-add">
+                    Adicionar +
+                </button>
+
+            </header>
+
+            <!-- listinha dos livros -->
+            <section class="lista-livros">
+
+                <h1>A</h1>
+
+                <div class="livro-item">
+                    <span>Alaúde</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Alfaguara</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Appris</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Autêntica</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <h1>B</h1>
+
+                <div class="livro-item">
+                    <span>Bambozinho</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Bambolê</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Bazar do Tempo</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+                <div class="livro-item">
+                    <span>Blucher</span>
+                    <a href="#popup" class="dots">⋮</a>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!--aba de edição-->
+
+<div id="popup" class="popup">
+
+    <div class="popup-content">
+
+        <a href="#" class="close-btn">✕</a>
+
+        <h2>Editar editora:</h2>
+
+        <form class="edit-form">
+
+            <!-- NOME -->
+            <div class="campo">
+                <label for="nomeLivro">Nome</label>
+                <input
+                    type="text"
+                    id="nomeLivro"
+                    name="nomeLivro"
+                    placeholder="Digite o novo nome"
+                >
+            </div>
+
+            <!-- EDITORA -->
+            <div class="campo">
+                <label for="editoraLivro">Código</label>
+                <input
+                    type="text"
+                    id="editoraLivro"
+                    name="editoraLivro"
+                    placeholder="Digite o novo código"
+                >
+            </div>
+
+            <!-- nome -->
+            <div class="campo">
+                <label for="autorLivro">Contato</label>
+                <input
+                    type="text"
+                    id="autorLivro"
+                    name="autorLivro"
+                    placeholder="Digite o novo contato"
+                >
+            </div>
+
+        
+
+            
+
+                   
+            </div>
+
+            <!-- BOTÕES -->
+            <div class="bottom-buttons">
+
+                <button
+                    type="button"
+                    class="delete"
+                    id="btnExcluir"
+                >
+                    Excluir editora
+                </button>
+
+                <button
+                    type="submit"
+                    class="save"
+                    id="btnSalvar"
+                >
+                    Salvar
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+</body>
+</html>

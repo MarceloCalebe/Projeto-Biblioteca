@@ -1,0 +1,144 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0b0b16;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:900px;
+    height:430px;
+    background:#59b184;
+    display:flex;
+    overflow:hidden;
+}
+
+/* MENU */
+
+.sidebar{
+    width:150px;
+    background:#33966e;
+}
+
+.logo{
+    height:120px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-bottom:2px solid rgba(255,255,255,0.1);
+}
+
+.logo img{
+    width:90px;
+}
+
+.menu button{
+    width:100%;
+    padding:18px;
+    border:none;
+    background:#2e8f67;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    text-align:left;
+    padding-left:22px;
+    border-bottom:2px solid rgba(255,255,255,0.1);
+    cursor:pointer;
+}
+
+.menu button:hover{
+    background:#257b58;
+}
+
+/* CONTEÚDO */
+
+.content{
+    flex:1;
+    padding:20px;
+}
+
+.top{
+    display:flex;
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.search{
+    flex:1;
+    background:#f0f0e8;
+    border-radius:30px;
+    padding:15px 25px;
+    border:none;
+    font-size:22px;
+    font-weight:bold;
+    color:#555;
+}
+
+.add{
+    width:220px;
+    border:none;
+    border-radius:30px;
+    background:#f0f0e8;
+    font-size:22px;
+    font-weight:bold;
+    color:#555;
+    cursor:pointer;
+}
+
+/* TABELA */
+
+.section{
+    margin-bottom:25px;
+}
+
+.turma{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2e8f67;
+    color:white;
+    padding:8px;
+    font-size:18px;
+    text-align:left;
+}
+
+td{
+    background:rgba(255,255,255,0.15);
+    color:white;
+    padding:8px;
+    font-size:18px;
+}
+
+.status{
+    padding:5px 14px;
+    border-radius:20px;
+    font-weight:bold;
+    color:white;
+    display:inline-block;
+}
+
+.devolvido{
+    background:#34b94b;
+}
+
+.andamento{
+    background:#d9b600;
+}

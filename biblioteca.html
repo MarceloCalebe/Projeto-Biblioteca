@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="biblioteca.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo-container">
+            <img src="logolivro.jpg" alt="Logo" class="logo-img">
+        </div>
+        <nav class="menu">
+            <a href="#" class="menu-item active">Início</a>
+            <a href="#" class="menu-item">Usuários</a>
+            <a href="#" class="menu-item">Aluguéis</a>
+            <a href="#" class="menu-item">Editoras</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        
+        <header class="header">
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="search-input" placeholder="Pesquisar..." autocomplete="off">
+                </div>
+                
+                <div id="search-dropdown" class="search-dropdown">
+                    <div class="dropdown-item">
+                        <i class="far fa-clock"></i> <span>O Pequeno Príncipe</span>
+                    </div>
+                    <div class="dropdown-item">
+                        <i class="far fa-clock"></i> <span>NathanaelGomes2023</span>
+                    </div>
+                    <div class="dropdown-item">
+                        <i class="far fa-clock"></i> <span>Editora: Sucesso</span>
+                    </div>
+                    <div class="dropdown-item">
+                        <i class="far fa-clock"></i> <span>Aluguel: Clara dos Anjos</span>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="filter-btn">
+                <i class="fas fa-filter"></i>
+            </button>
+        </header>
+
+        <section class="genres-grid">
+            <div class="genre-card">Terror</div>
+            <div class="genre-card">Contos</div>
+            <div class="genre-card">Romance</div>
+            <div class="genre-card">Quadrinhos</div>
+            <div class="genre-card">Ficção Científica</div>
+            <div class="genre-card">Biografia</div>
+            <div class="genre-card">História</div>
+            <div class="genre-card">Poesia</div>
+            <div class="genre-card">Aventura</div>
+            <div class="genre-card">Infantil</div>
+        </section>
+
+    </main>
+
+    <script>
+        const searchInput = document.getElementById('search-input');
+        const searchDropdown = document.getElementById('search-dropdown');
+
+        // Mostra o histórico ao focar no input
+        searchInput.addEventListener('focus', () => {
+            searchDropdown.classList.add('active');
+        });
+
+        // Esconde o histórico ao clicar fora
+        document.addEventListener('click', (event) => {
+            if (!event.target.closest('.search-container')) {
+                searchDropdown.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

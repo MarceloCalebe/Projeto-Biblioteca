@@ -1,0 +1,200 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    background-color: #5fb485; /* Verde de fundo da área central */
+    overflow: hidden; /* Evita que a página inteira role */
+}
+
+/* --- BARRA LATERAL FIXA --- */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #0d7c50; /* Verde mais escuro da barra lateral */
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    flex-shrink: 0; /* Impede que a barra lateral esmague */
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.logo-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-item {
+    padding: 15px 25px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.menu-item:hover {
+    background-color: #3b8e64;
+}
+
+.menu-item.active {
+    background-color: #439a6c; /* Destaque para a página atual (Início) */
+}
+
+/* --- ÁREA CENTRAL (COM SCROLL) --- */
+.main-content {
+    flex-grow: 1;
+    height: 100vh;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto; /* Permite o scroll vertical apenas aqui */
+}
+
+/* Topo / Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    position: relative;
+    gap: 15px;
+}
+
+/* Container da Busca para posicionar o Dropdown */
+.search-container {
+    position: relative;
+    flex-grow: 1;
+    max-width: 600px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #e2edd7;
+    border-radius: 25px;
+    padding: 10px 20px;
+    width: 100%;
+}
+
+.search-icon {
+    color: #555;
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+/* Filtro lateral */
+.filter-btn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+/* --- INTERATIVIDADE DO HISTÓRICO (DROPDOWN) --- */
+.search-dropdown {
+    display: none; /* Escondido por padrão */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #e2edd7;
+    border-radius: 0 0 20px 20px;
+    margin-top: -10px; /* Encaixa logo abaixo do input */
+    padding-top: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    z-index: 10;
+    overflow: hidden;
+}
+
+/* Classe ativada via JavaScript */
+.search-dropdown.active {
+    display: block;
+}
+
+/* Modifica o input quando o menu está aberto para fazer junção visual */
+.search-container:focus-within .search-box {
+    border-radius: 20px 20px 0 0;
+    border-bottom: 1px solid #c8dbb8;
+}
+
+.dropdown-item {
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #555;
+    cursor: pointer;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #d4e5c7;
+}
+
+.dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.dropdown-item i {
+    color: #777;
+}
+
+.dropdown-item:hover {
+    background-color: #d4e5c7;
+    color: #111;
+}
+
+/* --- GRADE DE GÊNEROS (CARDS) --- */
+.genres-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding-bottom: 20px; /* Margem interna no fim para o scroll não cortar */
+}
+
+.genre-card {
+    background-color: #0d7c50; /* Verde escuro dos botões */
+    color: #ffffff;
+    height: 110px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    user-select: none;
+}
+
+.genre-card:hover {
+    transform: scale(1.03);
+    background-color: #3b8e64;
+}

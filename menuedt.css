@@ -1,0 +1,243 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #66B58A;
+    height: 80vh;
+}
+
+.container{
+    display: flex;
+    height: 400vh;
+    transform: scale(0.85);
+    transform-origin: top left;
+    width: 117%;
+}
+
+/* MENU */
+
+.sidebar{
+    width: 270px;
+    background: #2E9B74;
+    display: flex;
+    flex-direction: column;
+}
+/*logo*/
+.logo-container{
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    
+}
+
+.logo{
+    width: 180px;
+    border-radius: 200px
+}
+
+.menu{
+    margin-top: 20px;
+}
+
+.menu-item{
+    display: block;
+    padding: 40px;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.menu-item.active{
+    background: rgba(255,255,255,0.15);
+}
+
+/* CONTEÚDO */
+
+.main-content{
+    flex: 1;
+    padding: 40px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-box{
+    width: 600px;
+    height: 60px;
+    background: #F2F2EA;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.search-icon{
+    font-size: 20px;
+}
+
+.search-box input{
+    border: none;
+    background: transparent;
+    font-size: 26px;
+    width: 100%;
+    margin-left: 20px;
+    outline: none;
+}
+
+.btn-add{
+    border: none;
+    background: #F2F2EA;
+    padding: 15px 40px;
+    border-radius: 35px;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* LISTA */
+
+.lista-livros{
+    margin-top: 40px;
+    background: rgba(255,255,255,0.08);
+    height: 85vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.lista-livros h1{
+    font-size: 44px;
+    color: white;
+}
+
+.livro-item{
+    background: rgba(255,255,255,0.08);
+    margin-bottom: 10px;
+    padding: 18px 25px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.livro-item span{
+    color: white;
+    font-size: 20px;
+}
+
+.dots{
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+/* edição dos livros */
+
+
+
+.popup{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup:target{
+    display: flex;
+}
+
+.popup-content{
+    width: 750px;
+    background: #F2F2EA;
+    border-radius: 40px;
+    padding: 45px;
+    position: relative;
+    transform: scale(0.85);
+}
+
+.close-btn{
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    text-decoration: none;
+    color: #2E9B74;
+    font-size: 40px;
+}
+
+.popup-content h2{
+    text-align: center;
+    color: #2E9B74;
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+
+.edit-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label{
+    font-size: 22px;
+    color: #2E9B74;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select{
+    height: 60px;
+    border: 2px solid #4DB885;
+    border-radius: 18px;
+    padding: 0 18px;
+    font-size: 22px;
+    outline: none;
+    background: white;
+}
+
+.campo select{
+    cursor: pointer;
+}
+
+.button
+
+.bottom-buttons{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.delete{
+    background: #505050;
+    color: white;
+    border: none;
+    padding: 18px 35px;
+    border-radius: 18px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.save{
+    background: #70D195;
+    color: black;
+    border: none;
+    padding: 18px 55px;
+    border-radius: 18px;
+    font-size: 22px;
+    cursor: pointer;
+}
